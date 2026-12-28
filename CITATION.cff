@@ -1,0 +1,42 @@
+{
+ "cff-version": "1.2.0",
+ "message": "Please cite this version of the dataset.",
+ "type": "dataset",
+ "authors": [
+  {
+   "family-names": "Chu",
+   "given-names": "Chen-Yu",
+   "orcid": "https://orcid.org/0009-0003-9738-6914"
+  }
+ ],
+ "title": "《醫經千文》（京都大學富士川文庫 RB00000948，刊本） / Ikei senmon — A Printed Japanese Medical Primer",
+ "version": "0.2.0",
+ "date-released": "2026-12-28",
+ "license": "CC-BY-4.0",
+ "repository-code": "https://github.com/poplolioi11/kyoto-rb00000948-ikei-senmon",
+ "url": "https://github.com/poplolioi11/kyoto-rb00000948-ikei-senmon/releases/tag/v0.2.0",
+ "keywords": [
+  "富士川文庫",
+  "Fujikawa Collection",
+  "京都大學",
+  "Kyoto University",
+  "醫經千文",
+  "Ikei senmon",
+  "數位人文",
+  "Digital humanities",
+  "文獻學",
+  "Textual scholarship",
+  "漢字",
+  "Chinese characters",
+  "漢文",
+  "Literary Chinese",
+  "医経千文",
+  "刊本",
+  "Printed books",
+  "芦徳林",
+  "醫學史",
+  "History of medicine",
+  "日本醫學史",
+  "History of Japanese medicine"
+ ]
+}
